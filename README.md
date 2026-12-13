@@ -64,6 +64,8 @@ i'm still figuring github out, this page may look better later
 <li><b>Trans Crest Shield</b> - Old medium metal shield of unknown origin. The trans crest is lightly imbued with wokeness, which slightly speeds stamina recovery. TRANS RIGHTS!!!!!</li>
 
 <li><b>Havel's Greatshield</b> - Greatshield of the legendary Havel the Rock. Cut straight from a great slab of stone. This greatshield is imbued with the magic of Havel, proves a strong defense, and is incredibly heavy. A true divine heirloom on par with the Dragon tooth.</li>
+
+<li><b>Logarius' Wheel</b> - Weapon wielded by martyr Logarius' band of executioners</li>
 </ul>
 
 ## Spears:
