@@ -18,6 +18,21 @@
           "component": "minecraft:custom_name",
           "cases": [
             {
+              "when": "Logarius' Wheel",
+              "model": {
+                "type": "minecraft:condition",
+                "property": "minecraft:using_item",
+                "on_true": {
+                  "type": "minecraft:model",
+                  "model": "ownpack:item/bb_logarius_wheel_blocking"
+                },
+                "on_false": {
+                  "type": "minecraft:model",
+                  "model": "ownpack:item/bb_logarius_wheel"
+                }
+              }
+            },
+            {
               "when": "Round Shield",
               "model": {
                 "type": "minecraft:condition",
@@ -139,6 +154,13 @@
             "property": "minecraft:component",
             "component": "minecraft:custom_name",
             "cases": [
+              {
+                "when": "Logarius' Wheel",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "ownpack:item/bb_logarius_wheel"
+                }
+              },
               {
                 "when": "Round Shield",
                 "model": {
